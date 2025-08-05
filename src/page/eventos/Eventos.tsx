@@ -1,0 +1,11 @@
+import './eventos.scss'
+
+const Eventos = () => {
+  return (
+    <div>
+      <h2>Eventos</h2>
+    </div>
+  )
+}
+
+export default Eventos
